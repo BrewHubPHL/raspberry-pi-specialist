@@ -10,8 +10,10 @@ tags:
   - python
   - coolify
   - iot
+  - rs485
 when_to_use:
   - Bootstrapping Pi 5 as a fleet edge node (scale, printer, sensors)
+  - Driving RS-485 lock-control boards (KERONG KR-NCU16L) from a bank Pi
   - Writing small Python HTTP daemons consumed by Next.js on the LAN
   - Running Coolify or Docker workloads on ARM64 Pi
   - Configuring systemd, udev, mDNS, and Tailscale on shop hardware
@@ -41,6 +43,7 @@ Edge hardware guidance for **Raspberry Pi 5** (and Pi 4 4GB+) in a sovereign sho
 | systemd + udev | `patterns/systemd-peripherals.md` |
 | Coolify on Pi (optional) | `patterns/coolify-on-pi.md` |
 | Tailscale / tunnel | `patterns/fleet-networking.md` |
+| RS-485 locker controller | `patterns/rs485-locker-controller.md` |
 | Mistakes | [anti-patterns.md](anti-patterns.md) |
 | Abstract wiring | [examples/brew-hub-integration.md](examples/brew-hub-integration.md) |
 | Links | [references/official-docs-links.md](references/official-docs-links.md) |
